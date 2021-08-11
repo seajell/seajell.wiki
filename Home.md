@@ -1,3 +1,1 @@
-Welcome to the SeaJell wiki!
-
-Here listed all the guides that you need to use the SeaJell system.
+okay move all the docs to the Github Pages site.
